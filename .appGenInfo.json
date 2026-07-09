@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Thu Jan 08 2026 17:31:09 GMT-0300 (Brasilia Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://australia.uni.local:8000/sap/opu/odata/sap/ZC_VPLIBERARORDEM_CDS",
+    "appName": "zsd_liberar_ordem",
+    "appTitle": "Liberar Ordens de Venda",
+    "appDescription": "Verba Permissiva",
+    "appNamespace": "",
+    "ui5Theme": "sap_fiori_3",
+    "ui5Version": "1.71.75",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.19.5",
+    "template": "List Report Page V2",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZC_VPLiberarOrdem"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}

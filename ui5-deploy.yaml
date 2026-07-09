@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+
+specVersion: "3.1"
+metadata:
+  name: zsdliberarordem
+type: application
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
+  customTasks:
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          url: http://australia.uni.local:8000
+          client: '100'
+        app:
+          name: ZUX_LIB_VERBA
+          package: ZP_VERBA_PERMISSIVA
+          transport: SHDK947847
+        exclude:
+          - /test/
